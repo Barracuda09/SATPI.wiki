@@ -3,5 +3,6 @@ Help in any way is appreciated, like:
 - web design
 - ideas / feature requests
 - test reports
+- questions
 - spread the word!
 
