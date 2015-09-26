@@ -1,6 +1,11 @@
-Welcome to the SATPI wiki!
+### Welcome to the SatPI wiki!
 
-build SatPI just run these commands:
+SatPI is an SAT>IP server for linux, suitable for running on an Raspberry Pi, BeagleBone or any other linux box.
+Currently supporting DVB-S, DVB-S2, DVB-T and DVB-C.
+
+***
+
+To build SatPI just run these commands:
 
     git clone git://github.com/Barracuda09/satpi.git
     cd satpi/
@@ -23,7 +28,5 @@ If you need to clean the project (because there was something wrong), use:
 If you like to build the documentation, use:
 
     make docu   (!! you need Doxygen and Graphviz/dot !!)
-------------------------------------------------------------------------
-- How to Obtain, Build and Install V4L-DVB Device Drivers:
 
-  http://www.linuxtv.org/wiki/index.php/How_to_Obtain,_Build_and_Install_V4L-DVB_Device_Drivers
+***
