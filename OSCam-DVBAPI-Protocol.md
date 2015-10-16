@@ -1,4 +1,4 @@
-If you like to try DVBAPI (but be aware it's still buggy), use:
+If you like to try OSCam DVBAPI (but be aware it's still buggy), use:
 
     make debug LIBDVBCSA=yes
 
