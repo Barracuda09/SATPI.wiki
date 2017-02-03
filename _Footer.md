@@ -1,1 +1,1 @@
-SatPI an SAT>IP server for linux  (c) 2015, 2016 Marc Postema
+SatPI an SAT>IP server for linux  (c) 2015 - 2017 Marc Postema
