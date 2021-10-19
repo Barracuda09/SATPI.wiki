@@ -1,4 +1,4 @@
-Welcome to the SATPI wiki!
+**## SatPI wiki**
 
 - [Donate](https://github.com/Barracuda09/SATPI/wiki/11.-Donate)
 - [Build SatPI](https://github.com/Barracuda09/SATPI/wiki/02.-Build-SatPI)
