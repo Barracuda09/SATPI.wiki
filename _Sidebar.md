@@ -1,0 +1,16 @@
+Welcome to the SATPI wiki!
+
+- [Donate](https://github.com/Barracuda09/SATPI/wiki/11.-Donate)
+- [Build SatPI](https://github.com/Barracuda09/SATPI/wiki/02.-Build-SatPI)
+  - [Create SatPI package for Ubuntu/Debian](https://github.com/Barracuda09/SATPI/wiki/08.-Create-SatPI-package-for-Ubuntu-or-Debian)
+- [Usage](https://github.com/Barracuda09/SATPI/wiki/03.-Usage)
+- [Setup Unicable and JESS](https://github.com/Barracuda09/SATPI/wiki/04.-Setup-Unicable-and-JESS)
+- [Setup DVB-S2(X) FBC-Tuners](https://github.com/Barracuda09/SATPI/wiki/06.-Setup-DVB-S2(X)-FBC-Tuners)
+- [SatPI on Vu+ or GigaBlue (Enigma2)](https://github.com/Barracuda09/SATPI/wiki/07.-SatPI-on-Vu-or-GigaBlue-(Enigma2))
+- [Setup OSCam DVBAPI Protocol](https://github.com/Barracuda09/SATPI/wiki/09.-Setup-OSCam-DVBAPI-Protocol)
+- [Help! with the Project](https://github.com/Barracuda09/SATPI/wiki/10.-Help!-with-the-Project)
+  - [SatPI Design and Global Functionality](https://github.com/Barracuda09/SATPI/wiki/15.-SatPI-Design-and-Global-Functionality)
+- [Explanation of Virtual tuners](https://github.com/Barracuda09/SATPI/wiki/05.-Explanation-of-Virtual-tuners)
+- [Contact](https://github.com/Barracuda09/SATPI/wiki/13.-Contact)
+- [Roadmap](https://github.com/Barracuda09/SATPI/wiki/12.-Roadmap)
+- [Background Info](https://github.com/Barracuda09/SATPI/wiki/14.-Background-Info)
