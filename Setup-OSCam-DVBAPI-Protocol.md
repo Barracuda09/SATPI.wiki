@@ -3,7 +3,7 @@ If you like to try OSCam DVBAPI use (Requires dvbcsa library):
     make debug LIBDVBCSA=yes
 
 You have to go to http://ip.of.your.box:8875 and find the 'Configure' page
-to setup the connection with OSCam.
+to setup the connection with OSCam.<br>
 **Press 'Enter' to save/confirm the values.**
 
 It's been tested with OSCam r10998 and r11272 with these api settings:
