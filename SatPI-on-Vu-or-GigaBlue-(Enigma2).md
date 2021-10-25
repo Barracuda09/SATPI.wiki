@@ -9,8 +9,8 @@ To setup:
   So SatPI will not use the Disabled tuners.<br>
   To use for example the enabled tuners for SatPI, you need to **disable** the tuner in **Enigma**
 - DVB-S2
-  - [04.-Setup-Unicable-and-JESS](https://github.com/Barracuda09/SATPI/wiki/04.-Setup-Unicable-and-JESS)
-  - [06.-Setup-DVB-S2(X)-FBC-Tuners](https://github.com/Barracuda09/SATPI/wiki/06.-Setup-DVB-S2(X)-FBC-Tuners)
+  - [Setup-Unicable-and-JESS](https://github.com/Barracuda09/SATPI/wiki/Setup-Unicable-and-JESS)
+  - [Setup-DVB-S2(X)-FBC-Tuners](https://github.com/Barracuda09/SATPI/wiki/Setup-DVB-S2(X)-FBC-Tuners)
 - DVB-C does not need any configuration
 ***
 ![image](https://user-images.githubusercontent.com/6542445/111830530-68655f00-88ee-11eb-9bf3-e1fd6a915213.png)
