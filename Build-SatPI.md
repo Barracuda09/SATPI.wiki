@@ -35,11 +35,11 @@
     `make ENIGMA=yes` -> _Normal build with Enigma support_<br/>
     `make debug ENIGMA=yes` -> _Debug build with Enigma support_<br/><br/>
 
-- Here is an toolchain I use for Vu+/GigaBlue Receivers (Broadcom CPU) it has MIPS and ARM cross-compiler:<br/>
+- Here is an Cross Compiling Toolchain, I use for Vu+/GigaBlue Receivers (Broadcom CPU) it has MIPS and ARM cross-compiler:<br/>
     `https://github.com/Broadcom/stbgcc-6.3/releases`<br/>
     `https://github.com/Broadcom/stbgcc-8.3/releases`<br/>
 
-- For Cross Compiling, here are some tips you can try _**(I did not try this myself)**_:<br/>
+- For Cross Compiling if there is no specific toolchain, here are some tips you can try _**(I did not try this myself)**_:<br/>
     - get the sys root like headers and libraries for your device and copy it to dir<br/>
     `export INCLUDES=--sysroot=dir`<br/>
     - for pointing to a different compiler for your device<br/>
