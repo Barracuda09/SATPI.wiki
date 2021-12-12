@@ -7,6 +7,7 @@
 
 <br>
 
+**NOTE:**<br>
 **Child PIPE** and **File TS Reader** will only work in combination with Translation see [mapping.m3u](https://github.com/Barracuda09/SATPI/blob/master/mapping.m3u).<br>
 If you want to use it directly by HTTP/RTSP, use command argument `--enable-unsecure-frontends` to start SatPI
  
