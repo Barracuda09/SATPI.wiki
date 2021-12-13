@@ -10,7 +10,7 @@
 - [Setup OSCam DVBAPI Protocol](https://github.com/Barracuda09/SATPI/wiki/Setup-OSCam-DVBAPI-Protocol)
 - [Help! with the Project](https://github.com/Barracuda09/SATPI/wiki/Help!-with-the-Project)
   - [SatPI Design and Global Functionality](https://github.com/Barracuda09/SATPI/wiki/SatPI-Design-and-Global-Functionality)
-- [Virtual-tuners:-Explanation](https://github.com/Barracuda09/SATPI/wiki/Virtual-tuners:-Explanation)
+- [Virtual-tuners: Explanation](https://github.com/Barracuda09/SATPI/wiki/Virtual-tuners:-Explanation)
 - [Contact](https://github.com/Barracuda09/SATPI/wiki/Contact)
 - [Roadmap](https://github.com/Barracuda09/SATPI/wiki/Roadmap)
 - [Background Info](https://github.com/Barracuda09/SATPI/wiki/Background-Info)
