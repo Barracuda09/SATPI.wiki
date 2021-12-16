@@ -6,7 +6,7 @@
 - [Usage](https://github.com/Barracuda09/SATPI/wiki/Usage)
 - [Setup Unicable and JESS](https://github.com/Barracuda09/SATPI/wiki/Setup-Unicable-and-JESS)
 - [Setup DVB-S2(X) FBC-Tuners](https://github.com/Barracuda09/SATPI/wiki/Setup-DVB-S2(X)-FBC-Tuners)
-- [SatPI on Vu+ or GigaBlue (Enigma2)](https://github.com/Barracuda09/SATPI/wiki/SatPI-on-Vu-or-GigaBlue-(Enigma2))
+- [SatPI on Vu\+ or GigaBlue (Enigma2)](https://github.com/Barracuda09/SATPI/wiki/SatPI-on-Vu-or-GigaBlue-(Enigma2))
 - [Setup OSCam DVBAPI Protocol](https://github.com/Barracuda09/SATPI/wiki/Setup-OSCam-DVBAPI-Protocol)
 - [Help! with the Project](https://github.com/Barracuda09/SATPI/wiki/Help!-with-the-Project)
   - [SatPI Design and Global Functionality](https://github.com/Barracuda09/SATPI/wiki/SatPI-Design-and-Global-Functionality)
