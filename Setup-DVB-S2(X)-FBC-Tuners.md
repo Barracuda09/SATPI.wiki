@@ -1,8 +1,7 @@
 - FBC Configuration
-
-  - **_FBC Connection_**  A or B  (To which root/physical frontend/tuner this frontend is connected to)
-  - **_FBC Linked_**  Yes (If this is not the root/physical frontend/tuner (A or B) this should be set)
-  - **_Send DiSEqC Via Linked Root Tuner_**  Yes (only if the DiSEqC command should be set via root/physical(A or B) frontend/tuner) 
+  - **_FBC Connection_** <br> Select A or B. To which physical tuner this frontend is connected to
+  - **_FBC Linked_** <br> Tick if this is not the physical tuner (A or B)
+  - **_Send DiSEqC Via Linked Root Tuner_** <br> Tick if the DiSEqC command should be send via root(A or B) tuner
 
 - DiSEqC Configuration
   - [Setup the correct DiSEqC (Unicable/JESS/Switch/LNB)](https://github.com/Barracuda09/SATPI/wiki/Setup-Unicable-and-JESS)
