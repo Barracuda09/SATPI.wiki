@@ -4,6 +4,9 @@ Test was performed with Enigma2 **not running** (headless) on the following devi
 - GigaBlue UHD Quad 4K _(DVB-S2X)_
 <br>
 
+**It is important to remember to press 'Enter' key after changing values to save your changes**
+<br>
+
 To setup:
 - In _Frontend_ Info page you can enable or disable a frontend for use in SAT>IP.<br>
   So SatPI will not use the Disabled tuners.<br>
