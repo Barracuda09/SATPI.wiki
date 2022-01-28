@@ -1,7 +1,7 @@
 Test was performed with Enigma2 **not running** (headless) on the following devices:
-- Vu+ Uno 4K _(DVB-S2 and DVB-C)_
+- Vu+ Uno 4K with FBC Tuners _(DVB-S2 and DVB-C)_
 - Vu+ Zero 4K _(DVB-S2X)_
-- GigaBlue UHD Quad 4K _(DVB-S2X)_
+- GigaBlue UHD Quad 4K with FBC-Tuner _(DVB-S2X)_
 <br>
 
 **It is important to remember to press 'Enter' key after changing values to save your changes**
