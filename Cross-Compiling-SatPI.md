@@ -1,6 +1,7 @@
 - Here is an Cross Compiling Toolchain, I use for Vu+/GigaBlue Receivers (Broadcom CPU) it has MIPS and ARM cross-compiler:<br/>
     `https://github.com/Broadcom/stbgcc-6.3/releases`<br/>
     `https://github.com/Broadcom/stbgcc-8.3/releases`<br/>
+  _It should be unpacket it in `~/vu/opt/` on you build environment because the envARM.sh uses this path_<br/>
 
 - If you like to run it on an Enigma2 box **_(With the correct toolchain)_**, use:<br/>
     `source envARM.sh` -> _Only once, to enable build environment for ARM Broadcom cross-compiler_<br/>
@@ -8,6 +9,14 @@
     `source envMIPSEL.sh` -> _Only once, to enable build environment for MIPSEL Broadcom cross-compiler_<br/>
     `make ENIGMA=yes` -> _Normal build with Enigma support_<br/>
     `make debug ENIGMA=yes` -> _Debug build with Enigma support_<br/><br/>
+
+- Cross Compiling with DVBCSA, then copy these files to your build environment:<br/>
+    - The header file `dvbcsa.h` needs to go here:<br/>
+      `~/vu/opt/toolchains/stbgcc-8.3-0.4/arm-unknown-linux-gnueabihf/include/c++/8.3.0/dvbcsa/dvbcsa.h`<br/>
+    - Find on the receiver `/usr/lib/libdvbcsa.so.1.0.1` and just copy and rename it to:<br/>
+      `~/vu/opt/toolchains/stbgcc-8.3-0.4/arm-unknown-linux-gnueabihf/lib/libdvbcsa.so`<br/>
+    - You can install `libdvbcsa` package in (OpenATV or Teamblue) with:<br/>
+      `opkg install libdvbcsa`<br/><br/>
 
 - For Cross Compiling if there is no specific toolchain, here are some tips you can try _**(I did not try this myself)**_:<br/>
     - get the sys root like headers and libraries for your device and copy it to dir<br/>
