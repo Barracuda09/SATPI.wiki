@@ -3,6 +3,7 @@
 - [Donate](https://github.com/Barracuda09/SATPI/wiki/Donate)
 - [Build SatPI](https://github.com/Barracuda09/SATPI/wiki/Build-SatPI)
   - [Create SatPI package for Ubuntu/Debian](https://github.com/Barracuda09/SATPI/wiki/Create-SatPI-package-for-Ubuntu-or-Debian)
+  - [Cross Compiling SatPI](https://github.com/Barracuda09/SATPI/wiki/Cross-Compiling-SatPI)
 - [Usage](https://github.com/Barracuda09/SATPI/wiki/Usage)
 - [Setup Unicable and JESS](https://github.com/Barracuda09/SATPI/wiki/Setup-Unicable-and-JESS)
 - [Setup DVB-S2(X) FBC-Tuners](https://github.com/Barracuda09/SATPI/wiki/Setup-DVB-S2(X)-FBC-Tuners)
