@@ -17,6 +17,3 @@
     `export CXXSUFFIX=`<br/>
     - To buils just run (Or some other build you like)<br/>
     `make debug`<br/>
-
-- If you like to build the documentation, use:<br/>
-    `make docu   (!! you need Doxygen and Graphviz/dot !!)`<br/>
