@@ -1,7 +1,7 @@
 - Here is an Cross Compiling Toolchain, I use for Vu+/GigaBlue Receivers (Broadcom CPU) it has MIPS and ARM cross-compiler:<br/>
     `https://github.com/Broadcom/stbgcc-6.3/releases`<br/>
     `https://github.com/Broadcom/stbgcc-8.3/releases`<br/>
-  _It should be unpacket it in `~/vu/opt/` on you build environment because the envARM.sh uses this path_<br/>
+  _It should be unpacket it in `~/vu/opt/` on you build environment, because the envARM.sh uses this path_<br/>
 
 - If you like to run it on an Enigma2 box **_(With the correct toolchain)_**, use:<br/>
     `source envARM.sh` -> _Only once, to enable build environment for ARM Broadcom cross-compiler_<br/>
