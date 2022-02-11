@@ -10,6 +10,7 @@ Test was performed with Enigma2 **not running** (headless) on the following devi
 It is possible to install SatPI directly in OpenATV/TeamBlue images with:
 - opkg update
 - opkg install satpi
+- [OpenATV HowTo](https://www.opena.tv/howtos/54527-satpi-satip-server-im-openatv-image.html)
 <br>
 
 To setup:
