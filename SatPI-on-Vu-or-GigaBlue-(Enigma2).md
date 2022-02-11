@@ -5,13 +5,12 @@ Test was performed with Enigma2 **not running** (headless) on the following devi
 - Vu+ Uno 4K with FBC Tuners _(DVB-S2 and DVB-C)_
 - Vu+ Zero 4K _(DVB-S2X)_
 - GigaBlue UHD Quad 4K with FBC-Tuner _(DVB-S2X)_
-<br>
+
 
 It is possible to install SatPI directly in OpenATV/TeamBlue images with:
 - opkg update
 - opkg install satpi
-- [OpenATV HowTo](https://www.opena.tv/howtos/54527-satpi-satip-server-im-openatv-image.html)
-<br>
+- See for more info [OpenATV HowTo](https://www.opena.tv/howtos/54527-satpi-satip-server-im-openatv-image.html)
 
 To setup:
 - In _Frontend_ Info page you can enable or disable a frontend for use in SAT>IP.<br>
