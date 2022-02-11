@@ -1,3 +1,5 @@
+**It is important to remember to press 'Enter' key after changing values to save your changes**
+
 - FBC Configuration
   - **_FBC Connection_** <br> Select A or B. To which physical tuner this frontend is connected to
   - **_FBC Linked_** <br> Tick this, if it is not the physical tuner (A or B)
