@@ -6,7 +6,7 @@ You have to go to http://ip.of.your.box:8875 and find the 'Configure' page
 to setup the connection with OSCam.<br>
 **Press 'Enter' to save/confirm the values.**
 
-It's been tested with OSCam r10998 and r11272 with these api settings:
+Recommended OSCam version is `r11704` and use these api settings:
 ```
 [dvbapi]
 enabled = 1
