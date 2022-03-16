@@ -10,13 +10,14 @@
     `make ENIGMA=yes` -> _Normal build with Enigma support_<br/>
     `make debug ENIGMA=yes` -> _Debug build with Enigma support_<br/><br/>
 
-- Cross Compiling with DVBCSA, then copy these files to your build environment:<br/>
+- Cross Compiling with DVBCSA, then copy these files to your build environment for example ARM:<br/>
     - The header file `dvbcsa.h` needs to go here:<br/>
       `~/vu/opt/toolchains/stbgcc-8.3-0.4/arm-unknown-linux-gnueabihf/include/c++/8.3.0/dvbcsa/dvbcsa.h`<br/>
     - Find on the receiver `/usr/lib/libdvbcsa.so.1.0.1` and just copy and rename it to:<br/>
       `~/vu/opt/toolchains/stbgcc-8.3-0.4/arm-unknown-linux-gnueabihf/lib/libdvbcsa.so`<br/>
     - You can install `libdvbcsa` package in (OpenATV or Teamblue) with:<br/>
       `opkg install libdvbcsa`<br/><br/>
+    - If you use MIPS or MIPSEL you need to copy the files to the appropriate directory for that compiler 
 
 - For Cross Compiling if there is no specific toolchain, here are some tips you can try _**(I did not try this myself)**_:<br/>
     - get the sys root like headers and libraries for your device and copy it to dir<br/>
