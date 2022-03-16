@@ -16,8 +16,8 @@
     - Find on the receiver `/usr/lib/libdvbcsa.so.1.0.1` and just copy and rename it to:<br/>
       `~/vu/opt/toolchains/stbgcc-8.3-0.4/arm-unknown-linux-gnueabihf/lib/libdvbcsa.so`<br/>
     - You can install `libdvbcsa` package in (OpenATV or Teamblue) with:<br/>
-      `opkg install libdvbcsa`<br/><br/>
-    - If you use MIPS or MIPSEL you need to copy the files to the appropriate directory for that compiler 
+      `opkg install libdvbcsa`<br/>
+    - If you use MIPS or MIPSEL you need to copy the files to the appropriate directory for that compiler<br/><br/>
 
 - For Cross Compiling if there is no specific toolchain, here are some tips you can try _**(I did not try this myself)**_:<br/>
     - get the sys root like headers and libraries for your device and copy it to dir<br/>
