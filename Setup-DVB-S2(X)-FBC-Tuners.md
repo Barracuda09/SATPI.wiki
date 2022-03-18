@@ -10,6 +10,6 @@
 - LNB Configuration
   - Setup the correct LNB
 - More Information
-  - [SatPI-on-Vu-or-GigaBlue-(Enigma2)](https://github.com/Barracuda09/SATPI/wiki/SatPI-on-Vu-or-GigaBlue-(Enigma2))
+  - [SatPI on Vu+ or GigaBlue (Enigma2)](https://github.com/Barracuda09/SATPI/wiki/SatPI-on-Vu-or-GigaBlue-(Enigma2))
 ***
 ![image](https://user-images.githubusercontent.com/6542445/111829608-3273ab00-88ed-11eb-8b52-3366ebc7b282.png)
