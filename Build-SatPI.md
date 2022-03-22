@@ -1,6 +1,6 @@
 - **Always Update the Web folder on your device as well, because it may contain new features** 
 - To build SatPI just run these commands:<br/>
-    `git clone https:://github.com/Barracuda09/satpi.git`<br/>
+    `git clone https://github.com/Barracuda09/satpi.git`<br/>
     `cd satpi/`<br/>
     `make`<br/>
 
