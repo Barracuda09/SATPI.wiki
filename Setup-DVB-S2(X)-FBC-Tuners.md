@@ -4,14 +4,12 @@
   - **_FBC Connection_** <br> Select A or B. To which physical tuner this frontend is connected to
   - **_FBC Linked_** <br> Tick this, if it is not the physical tuner (A or B)
   - **_Send DiSEqC Via Linked Root Tuner_** <br> Tick if the DiSEqC command should be send via root(A or B) tuner
-- Using SatPI as frontend for Tvheadend, you should increase in Tvheadend (in Advanced Settings):
-  - **Grace period** to 50 sec
-  - **Timeout (seconds)** to 50 sec
 - DiSEqC Configuration
   - [Setup the correct DiSEqC (Unicable/JESS/Switch/LNB)](https://github.com/Barracuda09/SATPI/wiki/Setup-Unicable-and-JESS)
 - LNB Configuration
   - Setup the correct LNB
 - More Information
   - [SatPI on Vu+ or GigaBlue (Enigma2)](https://github.com/Barracuda09/SATPI/wiki/SatPI-on-Vu-or-GigaBlue-(Enigma2))
+  - [Using-SatPI-as-frontend-for-Tvheadend](https://github.com/Barracuda09/SATPI/wiki/Using-SatPI-as-frontend-for-Tvheadend)
 ***
 ![image](https://user-images.githubusercontent.com/6542445/111829608-3273ab00-88ed-11eb-8b52-3366ebc7b282.png)
