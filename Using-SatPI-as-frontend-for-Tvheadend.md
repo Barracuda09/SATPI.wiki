@@ -1,3 +1,5 @@
+Mostly used for FBC tuners during scanning.
+
 - You should increase in Tvheadend (in Advanced Settings):
   - **Grace period** to 50 sec
   - **Timeout (seconds)** to 50 sec
