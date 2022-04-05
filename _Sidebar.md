@@ -6,7 +6,7 @@
   - [Create SatPI package for Ubuntu/Debian](https://github.com/Barracuda09/SATPI/wiki/Create-SatPI-package-for-Ubuntu-or-Debian)
   - [Development and git pointers](https://github.com/Barracuda09/SATPI/wiki/Development-and-git-pointers)
 - [Usage](https://github.com/Barracuda09/SATPI/wiki/Usage)
-- [Using SatPI as frontend for Tvheadend](https://github.com/Barracuda09/SATPI/wiki/Using-SatPI-as-frontend-for-Tvheadend)
+  - [Using SatPI as frontend for Tvheadend](https://github.com/Barracuda09/SATPI/wiki/Using-SatPI-as-frontend-for-Tvheadend)
 - [Setup Unicable and JESS](https://github.com/Barracuda09/SATPI/wiki/Setup-Unicable-and-JESS)
 - [Setup DVB-S2(X) FBC-Tuners](https://github.com/Barracuda09/SATPI/wiki/Setup-DVB-S2(X)-FBC-Tuners)
 - [SatPI on Vu\+ or GigaBlue (Enigma2)](https://github.com/Barracuda09/SATPI/wiki/SatPI-on-Vu-or-GigaBlue-(Enigma2))
