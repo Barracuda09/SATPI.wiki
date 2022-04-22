@@ -3,7 +3,7 @@
     `https://github.com/Broadcom/stbgcc-8.3/releases`<br/>
   _It should be unpacket it in `~/vu/opt/` on your build environment, because the envARM.sh uses this path_<br/>
 
-- If you like to run it on an Enigma2 box **_(With the correct toolchain)_**, use:<br/>
+- To setup the Cross Compile envirement for the correct CPU, use:<br/>
     `source envARM.sh` -> _Only once, to enable build environment for ARM Broadcom cross-compiler_<br/>
     `source envMIPS.sh` -> _Only once, to enable build environment for MIPS Broadcom cross-compiler_<br/>
     `source envMIPSEL.sh` -> _Only once, to enable build environment for MIPSEL Broadcom cross-compiler_<br/>
