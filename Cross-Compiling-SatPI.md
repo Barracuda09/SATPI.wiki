@@ -1,12 +1,14 @@
 - Here is an Cross Compiling Toolchain, I use for Vu+/GigaBlue Receivers (Broadcom CPU) it has MIPS, MIPSEL and ARM cross-compiler:<br/>
     `https://github.com/Broadcom/stbgcc-6.3/releases`<br/>
     `https://github.com/Broadcom/stbgcc-8.3/releases`<br/>
-  _It should be unpacket it in `~/vu/opt/` on your build environment, because the envARM.sh uses this path_<br/>
+  _It should be unpacket it in `~/vu/opt/` on your build environment, because the envARM.sh uses this path_<br/><br/>
 
 - To setup (with above toolchain) the Cross Compile envirement for the correct CPU, use one of these:<br/>
     `source envARM.sh` -> _Only once, to enable build environment for ARM Broadcom cross-compiler_<br/>
     `source envMIPS.sh` -> _Only once, to enable build environment for MIPS Broadcom cross-compiler_<br/>
-    `source envMIPSEL.sh` -> _Only once, to enable build environment for MIPSEL Broadcom cross-compiler_<br/>
+    `source envMIPSEL.sh` -> _Only once, to enable build environment for MIPSEL Broadcom cross-compiler_<br/><br/>
+
+- To run SatPI on Enigma2 you can use:<br/>
     `make ENIGMA=yes` -> _Normal build with Enigma support_<br/>
     `make debug ENIGMA=yes` -> _Debug build with Enigma support_<br/><br/>
 
