@@ -10,8 +10,8 @@
   `git status` -> _This will check the status of changed or added files_<br>
   `git add --all` -> _Will stage(add) all changed (new, modified, and deleted) files_<br>
 
-- When you are finished with the new feature, commit this to the new branch:<br>
-  `git commit -m "Added some cool feature"`
+- When you are finished with the new feature, commit this (with GPG-sign -S) to the new branch:<br>
+  `git commit -S -m "Added some cool feature"`
 
 - When you need to work on a different branch, and you are not finished to commit these changes,
   you can stash the changes before checking out this different branch:<br>
