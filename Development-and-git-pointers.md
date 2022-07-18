@@ -25,7 +25,7 @@
 
 - Now we need to merge this with master with:<br>
   `git checkout master` -> _Switch back to master_<br>
-  `git merge add-new-feature` -> _Merge `add-new-feature` with master_<br>
+  `git merge add-new-feature` -> _Merge branch `add-new-feature` with master_<br>
   `git status` -> _Will show the conflicting(unmerged) files (if any occure)_<br>
   `git branch -d add-new-feature` -> _Delete the `add-new-feature` as it is not needed anymore_<br>
 
