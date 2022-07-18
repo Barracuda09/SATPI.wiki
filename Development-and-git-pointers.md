@@ -27,7 +27,7 @@
   `git checkout master` -> _Switch back to master_<br>
   `git merge add-new-feature` -> _Merge branch `add-new-feature` with master_<br>
   `git status` -> _Will show the conflicting(unmerged) files (if any occure)_<br>
-  `git branch -d add-new-feature` -> _Delete the `add-new-feature` as it is not needed anymore_<br>
+  `git branch -d add-new-feature` -> _Delete (if not needed anymore) the `add-new-feature` as it is not needed anymore_<br>
 
 - When conflicts occure when merging:<br>
   `git status` -> _Will show the conflicting(unmerged) files_<br>
