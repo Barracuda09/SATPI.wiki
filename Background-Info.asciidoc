@@ -77,7 +77,7 @@ PAT/PMT:
        shall be sent in the payload of that packet.
 
   2) Bit
-      7 - Section syntax ind.
+	  7 - Section syntax ind.
 	  6 - '0'
 	  5 - don't care
 	  4 - don't care
@@ -91,14 +91,14 @@ PAT/PMT:
 	  0 - section length (lsb)
 
   3) Bit
-      7 - don't care
+	  7 - don't care
 	  6 - don't care
 	  5 - version number (msb)
 	  4 - version number
 	  3 - version number
 	  2 - version number
-	  1 - version number
-	  0 - version number (lsb)
+	  1 - version number (lsb)
+	  0 - Current Next Indicator
 
 
   PMT:
