@@ -8,9 +8,10 @@ Currently supporting:
 - Transform for example DVB-S(2) requests to DVB-C 
 - RTP/AVP over UDP and TCP
 - Decrypting of channels via DVB-API protocol implemented by OSCam, therefore you need the dvbcsa library and an official subscription
-- FILE input, reading from an TS File
-- STREAMER input, reading from an multicast/unicast input
-- CHILDPIPE input, reading from an PIPE input for example wget
+- Virtual tuners
+  - FILE input, reading from an TS File
+  - STREAMER input, reading from an multicast/unicast input
+  - CHILDPIPE input, reading from an PIPE input for example wget and [childpipe-hdhomerun-example.sh](https://github.com/Barracuda09/SATPI/blob/master/scripts/childpipe-hdhomerun-example.sh) in combination with [mapping.m3u](https://github.com/Barracuda09/SATPI/blob/master/mapping.m3u)
 
 Work in Progress:
 - DVB-CI support (Help with coding is highly appreciated), for implementation use: DVBCA=yes
