@@ -26,7 +26,7 @@
 
 - For reading with wget and pipe into VLC:
 
-        wget -qO- http://ip.of.your.box:8875/?src=2%26fe=2%26freq=11052.75%26sr=22000%26msys=dvbs2%26mtype=8psk%26pol=h%26fec=23%26pids=0,1,16,17,18,1039,5420,5421,5424 | vlc -
+        wget -qO- "http://ip.of.your.box:8875/?src=2%26fe=2%26freq=11052.75%26sr=22000%26msys=dvbs2%26mtype=8psk%26pol=h%26fec=23%26pids=0,1,16,17,18,1039,5420,5421,5424" | vlc -
 
 - For watching a live stream in VLC use the following examples:
 
