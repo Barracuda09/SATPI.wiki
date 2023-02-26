@@ -26,6 +26,7 @@
 - If you like to try OSCam with DVBAPI, use:<br/>
     `make LIBDVBCSA=yes` -> _Normal build with DVBAPI support_<br/>
     `make debug LIBDVBCSA=yes` -> _Debug build with DVBAPI support_<br/>
+    `make debug ENIGMA=yes LIBDVBCSA=yes ICAM=yes` -> _Normal build with DVBAPI and ICAM support_<br/>
 
 - [Create SatPI package for Ubuntu/Debian](https://github.com/Barracuda09/SATPI/wiki/08.-Create-SatPI-package-for-Ubuntu-or-Debian)
 
