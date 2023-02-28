@@ -6,8 +6,10 @@ Currently supporting:
 - DVB-S(2), DVB-T(2) and DVB-C
 - Web Interface for monitoring and configuring
 - Transform for example DVB-S(2) requests to DVB-C 
-- RTP/AVP over UDP and TCP
+- RTP/AVP and RTP/AVP/TCP streaming
+- HTTP streaming
 - Decrypting of channels via DVB-API protocol implemented by OSCam, therefore you need the dvbcsa library and an official subscription
+- ICAM support needs an updated dvbcsa library
 - Virtual tuners
   - FILE input, reading from an TS File
   - STREAMER input, reading from an multicast/unicast input
