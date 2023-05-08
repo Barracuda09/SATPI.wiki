@@ -7,7 +7,7 @@
 - DiSEqC Configuration
   - [Setup the correct DiSEqC (Unicable/JESS/Switch/LNB)](https://github.com/Barracuda09/SATPI/wiki/Setup-Unicable-and-JESS)
 - LNB Configuration
-  - Setup the correct LNB
+  - [Setup the correct LNB](https://github.com/Barracuda09/SATPI/wiki/Setup-the-correct-LNB)
 - More Information
   - [SatPI on Vu+ or GigaBlue (Enigma2)](https://github.com/Barracuda09/SATPI/wiki/SatPI-on-Vu-or-GigaBlue-(Enigma2))
   - [Using SatPI as frontend for Tvheadend](https://github.com/Barracuda09/SATPI/wiki/Using-SatPI-as-frontend-for-Tvheadend)
