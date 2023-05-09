@@ -5,9 +5,9 @@ Examples for LNB configurations.
   - Log Low (Mhz) = 9750
   - Log Switch (Mhz) = 11700
 
-- LNB with one LO of 107500
+- LNB with one LO of 10750
   - Log High (Mhz) = 0
-  - Log Low (Mhz) = 107500
+  - Log Low (Mhz) = 10750
   - Log Switch (Mhz) = 0
 
 ***
