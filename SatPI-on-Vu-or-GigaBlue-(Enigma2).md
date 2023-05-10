@@ -11,14 +11,16 @@ It is possible to install SatPI directly in OpenATV/TeamBlue images with:
 - opkg update
 - opkg install satpi
 - See for more info [OpenATV HowTo](https://www.opena.tv/howtos/54527-satpi-satip-server-im-openatv-image.html)
+- Use a Universal LNB in Enigma when using vtuner to 'interface' between SatPI frontends.
 
-To setup:
-- In _Frontend_ Info page you can enable or disable a frontend for use in SAT>IP.<br>
+To setup SatPI:
+- In _Frontend_ Info page (see below image) you can enable or disable a frontend for use in SAT>IP.<br>
   So SatPI will not use the Disabled tuners.<br>
   To use for example the enabled tuners for SatPI, you need to **disable** the tuner in **Enigma**
 - DVB-S2
   - [Setup-Unicable-and-JESS](https://github.com/Barracuda09/SATPI/wiki/Setup-Unicable-and-JESS)
   - [Setup-DVB-S2(X)-FBC-Tuners](https://github.com/Barracuda09/SATPI/wiki/Setup-DVB-S2(X)-FBC-Tuners)
+  - [Setup the correct LOF for LNB](https://github.com/Barracuda09/SATPI/wiki/Setup-the-correct-LNB)
 - DVB-C does not need any configuration
 ***
 ![image](https://user-images.githubusercontent.com/6542445/111830530-68655f00-88ee-11eb-9bf3-e1fd6a915213.png)
