@@ -11,6 +11,8 @@ It is possible to install SatPI directly in OpenATV/TeamBlue images with:
 - opkg update
 - opkg install satpi
 - See for more info [OpenATV HowTo](https://www.opena.tv/howtos/54527-satpi-satip-server-im-openatv-image.html)
+
+To setup SAT>IP Client through vtuner(satipclient):
 - Use a Universal LNB in Enigma when using vtuner to 'interface' between SatPI frontends.
 
 To setup SatPI:
