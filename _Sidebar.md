@@ -7,7 +7,7 @@
   - [Development and git pointers](https://github.com/Barracuda09/SATPI/wiki/Development-and-git-pointers)
 - [Usage](https://github.com/Barracuda09/SATPI/wiki/Usage)
   - [Using SatPI as frontend for Tvheadend](https://github.com/Barracuda09/SATPI/wiki/Using-SatPI-as-frontend-for-Tvheadend)
-  - [Using SatPI for Transforming request or 'Advertise-as'](https://github.com/Barracuda09/SATPI/wiki/Transforming(Advertise-as)-Requests)
+  - [Using SatPI for Transforming requests or 'Advertise-as'](https://github.com/Barracuda09/SATPI/wiki/Transforming(Advertise-as)-Requests)
 - [Setup](https://github.com/Barracuda09/SATPI/wiki/Setup)
   - [Setup DVB-S2(X) FBC-Tuners](https://github.com/Barracuda09/SATPI/wiki/Setup-DVB-S2(X)-FBC-Tuners)
   - [Setup Unicable and JESS](https://github.com/Barracuda09/SATPI/wiki/Setup-Unicable-and-JESS)
