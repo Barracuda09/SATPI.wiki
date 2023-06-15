@@ -2,7 +2,7 @@
 
 SatPI is an SAT>IP server for linux, suitable for running on an Raspberry Pi, VU+, BeagleBone or any other linux box.
 
-[![PayPal](https://img.shields.io/badge/donate-PayPal-blue.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=H9AX9N7HWSWXE&item_name=SatPI&item_number=SatPI&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHosted)
+[![PayPal](https://img.shields.io/badge/donate-PayPal-blue.svg)](https://www.paypal.com/donate/?business=H9AX9N7HWSWXE&no_recurring=0&item_name=If+you+use+and+like+SatPI%2C+please+consider+making+a+donation+for+my+effort+in+creating+it+and+make+it+beter.+Thanks%21&currency_code=EUR)
 
 Currently supporting:
 - DVB-S(2), DVB-T(2) and DVB-C
