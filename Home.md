@@ -1,11 +1,13 @@
-### Welcome to the SatPI wiki!
+### Welcome to the SatPI wiki!<br>
 
-SatPI is an SAT>IP server for linux, suitable for running on an Raspberry Pi, VU+, GigaBlue or any other linux box.
+SatPI is an SAT>IP server for linux, suitable for running on an Raspberry Pi, VU+, GigaBlue or any other linux box.<br>
+***
 
+If you find this SAT>IP server useful, please consider making a donation for my effort in creating it.<br>
 | PayPal | Github Sponsor Page |
 |--------|--------------|
 | [![PayPal](https://img.shields.io/badge/donate-PayPal-blue.svg)](https://www.paypal.com/donate/?business=H9AX9N7HWSWXE&no_recurring=0&item_name=If+you+use+and+like+SatPI%2C+please+consider+making+a+donation+for+my+effort+in+creating+it+and+make+it+beter.+Thanks%21&currency_code=EUR) | [Sponsor Me](https://github.com/sponsors/Barracuda09) |
-
+***
 Currently supporting:
 - DVB-S(2), DVB-T(2) and DVB-C
 - Web Interface for monitoring and configuring
@@ -18,8 +20,15 @@ Currently supporting:
   - FILE input, reading from an TS File
   - STREAMER input, reading from an multicast/unicast input
   - CHILDPIPE input, reading from an PIPE input for example wget and [childpipe-hdhomerun-example.sh](https://github.com/Barracuda09/SATPI/blob/master/scripts/childpipe-hdhomerun-example.sh) in combination with [mapping.m3u](https://github.com/Barracuda09/SATPI/blob/master/mapping.m3u)
-
+***
+Tested Programs:
+- Tvheadend: this is a TV streaming server see [Howto](https://tvheadend.org)
+- DVBviewer Lite Edition see [Satip Info](http://www.satip.info/products)
+- Elgato Sat>IP App for Android
+- VDR
+- satip-client for Enigma2 boxes
+- VLC see [Howto](http://satip.info/sites/satip/files/files/Microsoft%20Word%20-%20mini-howto_satip_with_vlc_v2.pdf)
+***
 Work in Progress:
 - DVB-CI support (Help with coding is highly appreciated), for implementation use: DVBCA=yes
 
-***
