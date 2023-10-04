@@ -14,6 +14,7 @@ Currently supporting:
 - Transform for example DVB-S(2) requests to DVB-C 
 - RTP/AVP and RTP/AVP/TCP streaming
 - HTTP streaming
+- RTP/AVP Multicast streaming
 - Decrypting of channels via DVB-API protocol implemented by OSCam, therefore you need the dvbcsa library and an official subscription
 - ICAM support needs an updated dvbcsa library
 - Virtual tuners
