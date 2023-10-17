@@ -1,5 +1,7 @@
 - To set up a muticast stream via an HTTP request, use this extra parameter:
   - multicast=IP_ADDR,RTP_PORT,RTCP_PORT,TTL
+- To stop the multicast stream:
+  - Use the checkmark in the **Frontend Overview** Page to disable/stop the stream
 
 example:
 ```
