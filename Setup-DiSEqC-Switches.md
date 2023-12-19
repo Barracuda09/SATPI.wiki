@@ -17,5 +17,8 @@ The DiSEqC switches that are supported are:
       - 0 means do **not** send tone burst
       - 1 means send tone burst
 
-The switches have an variable(adjustable) number of inputs(LNBs). When set to 1, all inputs will use the same LNB.
+  - 'Number of Switch Inputs -- _specifies how many inputs (LNBs) this switch has. When set to 1, all inputs will use the same LNB._
+  - 'Repeat DiSEqC' -- _specifies how many times the DiSEqC command should be repeated_
+  - 'Delay before write' -- _specifies the time to wait after 18V is set and before sending DiSEqC command_
+  - 'Delay after write' -- _specifies the time to wait after sending DiSEqC command and before 13V is set back_
 
