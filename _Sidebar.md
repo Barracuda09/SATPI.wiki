@@ -15,7 +15,7 @@
   - [Setup DiSEqC Switches](https://github.com/Barracuda09/SATPI/wiki/Setup-DiSEqC-Switches)
   - [Setup the correct LNB](https://github.com/Barracuda09/SATPI/wiki/Setup-the-correct-LNB)
   - [Setup OSCam DVBAPI Protocol](https://github.com/Barracuda09/SATPI/wiki/Setup-OSCam-DVBAPI-Protocol)
-- [SatPI on Vu\+ or GigaBlue (Enigma2)](https://github.com/Barracuda09/SATPI/wiki/SatPI-on-Vu-or-GigaBlue-(Enigma2))
+- [SatPI on Enigma2](https://github.com/Barracuda09/SATPI/wiki/SatPI-on-Enigma2)
 - [Help! with the Project](https://github.com/Barracuda09/SATPI/wiki/Help!-with-the-Project)
   - [SatPI Design and Global Functionality](https://github.com/Barracuda09/SATPI/wiki/SatPI-Design-and-Global-Functionality)
 - [Virtual-tuners explained](https://github.com/Barracuda09/SATPI/wiki/Virtual-tuners-explained)
