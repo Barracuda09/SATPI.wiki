@@ -14,6 +14,7 @@ It is possible to install SatPI directly in OpenATV/TeamBlue images with:
 
 To setup SAT>IP Client through vtuner(satipclient):
 - Use a Universal LNB in Enigma when using vtuner to 'interface' between SatPI frontends. And setup the correct LNB in SatPI (see below)
+- If there are no kabels connected to the physical tuner, you need to disable them in Enigma.<br>
 
 To setup SatPI:
 - In _Frontend_ Info page (see below image) you can enable or disable a frontend for use in SAT>IP.<br>
@@ -21,7 +22,6 @@ To setup SatPI:
   - SatPI will not use the Disabled tuners, so it leaves them for other processes.<br>
   - **IMPORTANT**: The enabled tuners in SatPI, need to be **disable** in **Enigma**.<br>
     Because Enigma does not check if tuners are usable, or locked by other processes, and therefor not go to next available tuner. So leave      the first tuners for Enigma to prevent this situation.
-  - If there are no kabels connected to the physical tuner, you need to disable them in Enigma.<br>
 - DVB-S2
   - [Setup-Unicable-and-JESS](https://github.com/Barracuda09/SATPI/wiki/Setup-Unicable-and-JESS)
   - [Setup-DVB-S2(X)-FBC-Tuners](https://github.com/Barracuda09/SATPI/wiki/Setup-DVB-S2(X)-FBC-Tuners)
