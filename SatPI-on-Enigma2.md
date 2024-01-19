@@ -17,9 +17,10 @@ To setup SAT>IP Client through vtuner(satipclient):
 
 To setup SatPI:
 - In _Frontend_ Info page (see below image) you can enable or disable a frontend for use in SAT>IP.<br>
-  - SatPI will not use the Disabled tuners.<br>
-  - For example the enabled tuners for SatPI, you need to **disable** the tuner in **Enigma**
-  - If there are no kabels connected to the physical tuner, you need to disable them.
+  - SatPI will not use the Disabled tuners, so it leaves them for other processes.<br>
+  - **IMPORTANT**: The enabled tuners in SatPI, need to be **disable** in **Enigma**.<br>
+    Because Enigma does not check if tuners are usable, or locked by other processes, and therefor not go to next available tuner.
+  - If there are no kabels connected to the physical tuner, you need to disable them in Enigma.<br>
 - DVB-S2
   - [Setup-Unicable-and-JESS](https://github.com/Barracuda09/SATPI/wiki/Setup-Unicable-and-JESS)
   - [Setup-DVB-S2(X)-FBC-Tuners](https://github.com/Barracuda09/SATPI/wiki/Setup-DVB-S2(X)-FBC-Tuners)
