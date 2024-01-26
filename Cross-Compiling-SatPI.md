@@ -4,9 +4,11 @@
   _It should be unpacket it in `~/vu/opt/` on your build environment, because the envARM.sh uses this path_<br/><br/>
 
 - To setup (with above toolchain) the Cross Compile environment for the correct CPU, use one of these:<br/>
-    `source envARM.sh` -> _Only once, to enable build environment for ARM Broadcom cross-compiler_<br/>
-    `source envMIPS.sh` -> _Only once, to enable build environment for MIPS Broadcom cross-compiler_<br/>
-    `source envMIPSEL.sh` -> _Only once, to enable build environment for MIPSEL Broadcom cross-compiler_<br/><br/>
+    - `source envARM.sh` -> _Only once, to enable build environment for ARM Broadcom cross-compiler_<br/>
+      - `source envARM.sh gcc12` -> _To use ARM GCC 12 cross-compiler_<br>
+
+    - `source envMIPS.sh` -> _Only once, to enable build environment for MIPS Broadcom cross-compiler_<br/>
+    - `source envMIPSEL.sh` -> _Only once, to enable build environment for MIPSEL Broadcom cross-compiler_<br/><br/>
 
 - To run SatPI on Enigma2 you can use:<br/>
     `make ENIGMA=yes` -> _Normal build with Enigma support_<br/>
