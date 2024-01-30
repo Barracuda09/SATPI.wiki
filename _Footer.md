@@ -1,1 +1,1 @@
-SatPI an SAT>IP server for linux  (c) 2014 - 2023 Marc Postema
+SatPI an SAT>IP server for linux  (c) 2014 - 2024 Marc Postema
