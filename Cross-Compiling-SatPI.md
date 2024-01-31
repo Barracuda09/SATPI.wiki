@@ -3,7 +3,7 @@
     `https://github.com/Broadcom/stbgcc-8.3/releases`<br/>
   _It should be unpacket it in `~/vu/opt/` on your build environment, because the envARM.sh uses this path_<br/><br/>
 
-- To setup (with above toolchain) the Cross Compile environment for the correct CPU, use one of these:<br/>
+- To setup (with above toolchain) the Cross Compile environment for the correct CPU, use one of these in a terminal:<br/>
     - `source envARM.sh` -> _Only once, to enable build environment for ARM Broadcom cross-compiler_<br/>
       - `source envARM.sh gcc12` -> _To use ARM GCC 12 cross-compiler_<br>
 
