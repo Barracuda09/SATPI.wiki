@@ -6,6 +6,7 @@
   - **_Send DiSEqC Via Linked Root Tuner_** <br> Tick if the DiSEqC command should be send via root(A or B) tuner. If you experience problems with switches or Unicable/Jess LNBs use this option.
 - DiSEqC Configuration
   - [Setup the correct DiSEqC (Unicable/JESS/Switch/LNB)](https://github.com/Barracuda09/SATPI/wiki/Setup-Unicable-and-JESS)
+  - [Setup DiSEqC Switches](https://github.com/Barracuda09/SATPI/wiki/Setup-DiSEqC-Switches)
 - LNB Configuration
   - [Setup the correct LNB](https://github.com/Barracuda09/SATPI/wiki/Setup-the-correct-LNB)
 - More Information
