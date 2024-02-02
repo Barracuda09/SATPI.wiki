@@ -8,7 +8,7 @@
    - 'Delay before write'&ensp;&ensp;&ensp;-- _specifies the time to wait after 18V is set and before sending DiSEqC command_
    - 'Delay after write'&ensp;&ensp;&ensp;&ensp;&ensp;-- _specifies the time to wait after sending DiSEqC command and before 13V is set back_
    - 'PIN (256 disabled)'&ensp;&ensp;-- _specifies the PIN set for this Frontend_
-
+ - When having difficulties getting a signal lock, try increasing `'Delay before write'` and `'Delay after write'` to 100
  - [Setup the correct LOF for LNB](https://github.com/Barracuda09/SATPI/wiki/Setup-the-correct-LNB)
 ***
 ![image](https://user-images.githubusercontent.com/6542445/111829979-aca42f80-88ed-11eb-9995-f3d1891b9aa1.png)
