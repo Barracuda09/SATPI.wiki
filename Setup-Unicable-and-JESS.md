@@ -4,7 +4,7 @@
    - 'Repeat DiSEqC'&ensp;&ensp;&ensp;&ensp;&ensp;-- _specifies how many times the DiSEqC command should be repeated_
    - 'DiSEqC'&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;-- _specifies 'DiSEqC Switch' / 'Unicable (EN50494) / 'Jess/Unicable 2 (EN50607)'_
    - 'Channel Freq (MHz)'&ensp;-- _specifies the 'User Band' or SCR frequency_
-   - 'Channel Slot (0-32)'&ensp;&ensp;-- _specifies the 'User Band' number **starting with 0**_
+   - 'Channel Slot (0-32)'&ensp;&ensp;-- _specifies the 'User Band' number **starting with 0 as first SCR**_
    - 'Delay before write'&ensp;&ensp;&ensp;-- _specifies the time to wait after 18V is set and before sending DiSEqC command_
    - 'Delay after write'&ensp;&ensp;&ensp;&ensp;&ensp;-- _specifies the time to wait after sending DiSEqC command and before 13V is set back_
    - 'PIN (256 disabled)'&ensp;&ensp;-- _specifies the PIN set for this Frontend_
