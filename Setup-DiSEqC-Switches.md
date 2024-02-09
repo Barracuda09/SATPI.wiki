@@ -22,4 +22,4 @@ The DiSEqC switches that are supported are:
   - 'Repeat DiSEqC' -- _specifies how many times the DiSEqC command should be repeated_
   - 'Delay before write' -- _specifies the time to wait after 18V is set and before sending DiSEqC command_
   - 'Delay after write' -- _specifies the time to wait after sending DiSEqC command and before 13V is set back_
-  - **_When having difficulties getting a signal lock, try increasing `'Delay before write'` and `'Delay after write'` to 100_**
+  - **_When having difficulties getting a signal lock, try increasing<br>`'Delay before write'` and `'Delay after write'` to 100 or more_**
