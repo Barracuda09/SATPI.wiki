@@ -6,5 +6,6 @@ Mostly used for FBC tuners during scanning.
   - **Timeout (seconds)** to 50 sec
   - **Maximum PIDs** to 20
   - **Send full PLAY cmd** not checked
+  - **Check tuner-number in signal-status messages** not checked (When using SatPI not only for TvHeadend)
 - In SatPI you can adjust in the frontend tab:
   - **Wait On Tuning Lock Timeout (ms)** to 3500
