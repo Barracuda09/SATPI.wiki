@@ -23,10 +23,10 @@
 - If you need to clean the project (because there was something wrong), use:<br/>
     `make clean`<br/>
 
-- If you like to try OSCam with DVBAPI, use:<br/>
-    `make LIBDVBCSA=yes` -> _Normal build with DVBAPI support_<br/>
-    `make debug LIBDVBCSA=yes` -> _Debug build with DVBAPI support_<br/>
-    `make debug ENIGMA=yes LIBDVBCSA=yes ICAM=yes` -> _Normal build with DVBAPI and ICAM support_<br/>
+- If you like to try OSCam with DVBAPI(ICAM), use:<br/>
+    `make LIBDVBCSA=yes` -> _Normal build with DVBAPI(ICAM) support_<br/>
+    `make debug LIBDVBCSA=yes` -> _Debug build with DVBAPI(ICAM) support_<br/>
+     -> **ICAM requires custom libvdbcsa** 
 
 - [Create SatPI package for Ubuntu/Debian](https://github.com/Barracuda09/SATPI/wiki/08.-Create-SatPI-package-for-Ubuntu-or-Debian)
 
