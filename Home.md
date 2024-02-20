@@ -16,7 +16,7 @@ Currently supporting:
 - HTTP streaming
 - RTP/AVP Multicast streaming [see howto](https://github.com/Barracuda09/SATPI/wiki/Setup-Multicast-stream-via-HTTP-request)
 - Decrypting of channels via DVB-API protocol implemented by OSCam, therefore you need the dvbcsa library and an official subscription
-- ICAM support needs an updated dvbcsa library
+- ICAM support needs an custom dvbcsa library
 - Virtual tuners
   - FILE input, reading from an TS File
   - STREAMER input, reading from an multicast/unicast input
