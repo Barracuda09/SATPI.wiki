@@ -10,7 +10,7 @@
 - LNB Configuration
   - [Setup the correct LNB](https://github.com/Barracuda09/SATPI/wiki/Setup-the-correct-LNB)
 - More Information
-  - [SatPI on Vu+ or GigaBlue (Enigma2)](https://github.com/Barracuda09/SATPI/wiki/SatPI-on-Vu-or-GigaBlue-(Enigma2))
+  - [SatPI on Enigma2](https://github.com/Barracuda09/SATPI/wiki/SatPI-on-Enigma2)
   - [Using SatPI as frontend for Tvheadend](https://github.com/Barracuda09/SATPI/wiki/Using-SatPI-as-frontend-for-Tvheadend)
 ***
 ![image](https://user-images.githubusercontent.com/6542445/111829608-3273ab00-88ed-11eb-8b52-3366ebc7b282.png)
