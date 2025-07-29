@@ -22,10 +22,9 @@ To setup SatPI:
   - SatPI will not use the Disabled tuners, so it leaves them for other processes.<br>
   - **IMPORTANT**: The enabled tuners in SatPI, need to be **disable** in **Enigma**.<br>
     Because Enigma does not check if tuners are usable, or locked by other processes, and therefor not go to next available tuner. So leave      the first tuners for Enigma to prevent this situation.
-- DVB-S2
+- DVB-S2 & DVB-C
   - [Setup-Unicable-and-JESS](https://github.com/Barracuda09/SATPI/wiki/Setup-Unicable-and-JESS)
-  - [Setup-DVB-S2(X)-FBC-Tuners](https://github.com/Barracuda09/SATPI/wiki/Setup-DVB-S2(X)-FBC-Tuners)
+  - [Setup-DVB-S2(X)-FBC-Tuners](https://github.com/Barracuda09/SATPI/wiki/Setup-DVB-S2(X)-&--DVB-C-FBC-Tuners)
   - [Setup the correct LOF for LNB](https://github.com/Barracuda09/SATPI/wiki/Setup-the-correct-LNB)
-- DVB-C does not need any configuration
 ***
 ![image](https://user-images.githubusercontent.com/6542445/111830530-68655f00-88ee-11eb-9bf3-e1fd6a915213.png)
