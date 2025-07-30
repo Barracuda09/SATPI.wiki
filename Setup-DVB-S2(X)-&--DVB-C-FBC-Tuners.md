@@ -1,5 +1,7 @@
 **It is important to remember to press 'Enter' key after changing values to save your changes**
 
+Test was performed with **Enigma2 not running** (headless)
+
 - FBC Configuration
   - **_FBC Connection_** <br> Select A or B. To which physical-input(root) tuner this frontend is connected to
   - **_FBC Linked_** <br> Tick this, if it is not the physical-input(root) tuner (A or B)
