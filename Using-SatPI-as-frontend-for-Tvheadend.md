@@ -2,6 +2,7 @@ Mostly used for FBC tuners during scanning.
 
 - You should change in Tvheadend (in Advanced Settings):<br>
   --> Do not forget to '_Enable_' the SAT>IP Frontend of SatPI in TvHeadend
+  - **RTP/AVP/TCP** set checked in _TV Adapter_
   - **Grace period** to 50 sec
   - **Timeout (seconds)** to 50 sec
   - **Maximum PIDs** to 20
