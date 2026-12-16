@@ -1,3 +1,8 @@
+**Security note:** SatPI is meant for a trusted home network.<br>
+The web interface HTTP, RTSP and SSDP have no authentication, so do not expose these ports to the internet
+(no port forwarding). Restrict them with a firewall to hosts that you trust.
+See [SECURITY.md](SECURITY.md) for how to report a vulnerability.
+
 - For help on options:
 
         ./satpi --help
