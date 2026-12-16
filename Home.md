@@ -40,12 +40,7 @@ Tested Programs:
 - satip-client for Enigma2 boxes
 - VLC see [Howto](http://satip.info/sites/satip/files/files/Microsoft%20Word%20-%20mini-howto_satip_with_vlc_v2.pdf)
 ***
-Pre Build:
 
-[1.6.2.206~g09df740-Enigma-MIPSEL.zip](https://github.com/user-attachments/files/29214264/1.6.2.206.g09df740-Enigma-MIPSEL.zip)
-
-[1.6.2.206~g09df740-Enigma-ARM.zip](https://github.com/user-attachments/files/29214266/1.6.2.206.g09df740-Enigma-ARM.zip)
-***
 Work in Progress:
 - DVB-CI support (Help with coding is highly appreciated), for implementation use: DVBCA=yes
 
