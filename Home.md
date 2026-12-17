@@ -1,7 +1,9 @@
-### Welcome to the SatPI wiki!<br>
+[![Latest release](https://img.shields.io/github/v/release/barracuda09/satpi?label=current%20version)](https://github.com/<eigenaar>/satpi/releases/latest)
 
+### Welcome to the SatPI wiki!<br>
 SatPI is an SAT>IP server for linux, suitable for running on an Raspberry Pi, VU+, GigaBlue or any other linux box.<br>
 
+**Check your version** in the web GUI or via `satpi --version`. It is recommended to update to at least version 2.1.4; this version includes important security fixes
 ## Scope and Hardening
 
 SatPI is meant for use in a trusted home network:
