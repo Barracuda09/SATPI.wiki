@@ -6,8 +6,8 @@ SatPI is an SAT>IP server for linux, suitable for running on an Raspberry Pi, VU
 **Check your version** in the web GUI or via `satpi --version`. It is recommended to update to at least version 2.1.4; this version includes important security fixes
 ## Scope and Hardening
 
-SatPI is meant for use in a trusted home network:
-- The web interface (HTTP), RTSP and SSDP have no authentication.
+SatPI is meant for use in a **trusted home network**:
+- The web interface HTTP, RTSP and SSDP have no authentication.
 - Do not expose the HTTP or RTSP port to the internet. Restrict them with a
   firewall to hosts that you trust.
 - SatPI often runs with high privileges on a set-top box, so treat every
